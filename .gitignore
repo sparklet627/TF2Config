@@ -5,9 +5,9 @@
 !/.gitignore
 
 # Allow only cfg and custom folder
-!/cfg/app
-!/cfg/m0rehud
-!/cfg/overrides
+!/cfg/app/
+!/cfg/m0rehud/
+!/cfg/overrides/
 !/custom/
 
 # Ignore random junk
